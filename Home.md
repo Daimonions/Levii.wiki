@@ -15,3 +15,9 @@ Here are some first explanations to read before you have a look at the wiki!
 `+example [<arg1> <arg2>]` - This syntax means that you can add arguments optionally but if you add them you need to add both arguments.\
 `+description <args...>` - In this example you need to add some text but you are not restricted to one word.
 
+## Commands
+### Message Commands
+#### Bot
+#### Dev
+#### Manager
+
