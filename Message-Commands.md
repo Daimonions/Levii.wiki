@@ -1,7 +1,14 @@
+## General Information
+On this page the bot and the user always need to have the permission `SEND_MESSAGES`. Those won't be mentioned under `Permissions`
+
 ## Bot
 ### ping
 **Aliases:** *none*\
-**Usage:** `ping`
+**Usage:** `ping`\
+**Permissions:**\
+<kbd>BOT</kbd> - `SEND_MESSAGES`\
+<kbd>USER</kbd> - `SEND_MESSAGES`
+
 
 Replies with the current bot ping. This command is a good indicator to check whether the bot is online or not.
 ***
