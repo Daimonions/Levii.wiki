@@ -11,6 +11,7 @@ Replies with the current bot ping. This command is a good indicator to check whe
 **Usage:** `eval <code...>`
 
 This is probably the most powerful command you have in this bot as it can execute commands and code that aren't even coded in the bot. It is only available for **1** developer at the moment.
+
 ### newcommand
 **Aliases:** `ncmd`\
 **Usage:** `eval <code...>`
